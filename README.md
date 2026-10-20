@@ -4,14 +4,14 @@ A MATLAB implementation of iterative numerical methods for computing eigenvalues
 
 ![MATLAB](https://img.shields.io/badge/MATLAB-R2023a-orange?style=for-the-badge&logo=mathworks)
 
-## 📋 Overview
+## Overview
 
 This project implements two scaled power methods for eigenvalue computation:
 - **Scaled Power Method Version 2 (SPM2)** - Computes dominant eigenvalue
 - **Scaled Power Method Version 1 (SPM1)** - Computes second eigenvalue using matrix deflation
 - **Complete Eigensolver** - Calculates all three eigenpairs of a 3×3 symmetric matrix
 
-## 🚀 Features
+## Features
 
 - Iterative eigenvalue computation with machine precision convergence
 - Matrix deflation for finding multiple eigenvalues
@@ -20,14 +20,14 @@ This project implements two scaled power methods for eigenvalue computation:
 - Rayleigh quotient calculation
 - Null space computation for third eigenvector
 
-## 📁 Files
+##  Files
 
 - `pm2.m` - Scaled Power Method Version 2 implementation
 - `pm1.m` - Scaled Power Method Version 1 with deflation
 - `eigsolve.m` - Complete eigensolver for all three eigenpairs
 - *(Additional file if you have 4)*
 
-## 🛠️ Usage
+##  Usage
 
 ### Calculate Dominant Eigenvalue (SPM2)
 ```matlab
@@ -48,7 +48,7 @@ x0 = [1; 1; 1];              % Initial guess
 % X: 3×3 matrix with eigenvectors as columns
 ```
 
-## 📊 Algorithm Details
+## Algorithm Details
 
 ### Scaled Power Method Version 2 (SPM2)
 1. Iterates until convergence to machine precision (eps)
@@ -68,12 +68,12 @@ x0 = [1; 1; 1];              % Initial guess
 3. Computes λ₃ from trace: λ₃ = trace(A) - λ₁ - λ₂
 4. Finds x₃ using null space: x₃ = null(A - λ₃I)
 
-## ⚙️ Requirements
+##  Requirements
 
 - MATLAB R2020a or later
 - No additional toolboxes required
 
-## 🧪 Testing
+##  Testing
 
 Generate test matrices using:
 ```matlab
@@ -88,7 +88,7 @@ A = A / 2;
 A * X(:,1) - lambda(1) * X(:,1)  % Should be near zero
 ```
 
-## 📝 Technical Notes
+##  Technical Notes
 
 - Convergence criterion: `max(abs(x_new - x_old)) < eps`
 - All matrices must be symmetric (checked in eigsolve.m)
