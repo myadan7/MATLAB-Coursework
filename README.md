@@ -25,7 +25,6 @@ This project implements two scaled power methods for eigenvalue computation:
 - `pm2.m` - Scaled Power Method Version 2 implementation
 - `pm1.m` - Scaled Power Method Version 1 with deflation
 - `eigsolve.m` - Complete eigensolver for all three eigenpairs
-- *(Additional file if you have 4)*
 
 ##  Usage
 
